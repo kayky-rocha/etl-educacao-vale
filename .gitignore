@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Segredos locais
+.env
+
+# Dados brutos
+data/raw/
+
+# Editores
+.vscode/
+.idea/
